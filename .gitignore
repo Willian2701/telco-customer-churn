@@ -1,0 +1,5 @@
+*.xlsx
+priority_list.csv
+.ipynb_checkpoints/
+__pycache__/
+.venv/
